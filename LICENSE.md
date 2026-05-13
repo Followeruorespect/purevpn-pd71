@@ -1,4 +1,4 @@
-
+Get the ultimate PureVPN app with PureVPN ultimate App: VPN-over-TOR & dynamic-IP. Featuring VPN-over-TOR and dynamic-IP, it's the best choice for secure and private internet
 
 
 
